@@ -17,12 +17,11 @@ The overall system has multiple components maintained over several repositories:
 
 ```mermaid
 architecture-beta
-    group dreamhost(cloud)[Dreamhost]
+    group Transit Appliance Architecture(cloud)[system]
 
-    service db(database)[Database] in api
-    service disk1(disk)[Storage] in api
-    service disk2(disk)[Storage] in api
-    service server(server)[Server] in api
+    service db(database)[Configs store] in system
+    service db(database)[Stops store] in system
+    service server(server)[Configuration App] in system
 
     db:L -- R:server
     disk1:T -- B:server
