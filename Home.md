@@ -6,7 +6,7 @@ The mission of the project is to provide passively available, easy to consume, i
 
 ```mermaid
 architecture-beta
-    group api(dreamhost)[Dreamhost]
+    group dreamhost(cloud)[Dreamhost]
 
     service db(database)[Database] in api
     service disk1(disk)[Storage] in api
