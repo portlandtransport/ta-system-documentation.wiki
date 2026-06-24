@@ -23,11 +23,11 @@ architecture-beta
     service db2(database)[Stops Store] in appliance
     service disk1(disk)[Storage] in appliance
     service disk2(disk)[Storage] in appliance
-    service server(server)[Server] in appliance
+    service app1(server)[Config Tool] in appliance
 
-    db2:L -- R:server
-    disk1:T -- B:server
-    disk2:T -- B:db1
+    app1:L <--> R:db1
+    app1:L <-- R:db2
+
 
 
 
