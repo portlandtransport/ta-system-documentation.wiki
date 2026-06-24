@@ -18,12 +18,11 @@ The overall system has multiple components maintained over several repositories:
 ```mermaid
 architecture-beta
     group appliance(cloud)[Transit Appliance]
-
+    service app1(server)[Config Tool] in appliance
     service db1(database)[Configs Store] in appliance
     service db2(database)[Stops Store] in appliance
-    service disk1(disk)[Storage] in appliance
-    service disk2(disk)[Storage] in appliance
-    service app1(server)[Config Tool] in appliance
+
+    
 
     app1:L <--> R:db1
     app1:L <-- R:db2
