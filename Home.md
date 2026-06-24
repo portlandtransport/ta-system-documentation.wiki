@@ -19,8 +19,8 @@ The overall system has multiple components maintained over several repositories:
 architecture-beta
     group appliance(cloud)[Transit Appliance]
 
-    service db-config(database)[Configs Store] in appliance
-    service db-stops(database)[Stops Store] in appliance
+    service db(database)[Configs Store] in appliance
+    service db(database)[Stops Store] in appliance
     service disk1(disk)[Storage] in appliance
     service disk2(disk)[Storage] in appliance
     service server(server)[Server] in appliance
