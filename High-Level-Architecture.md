@@ -1,15 +1,15 @@
-The screens make use of single-page Javascript display applications, running on a Raspberry Pi web kiosk stack.
+The screens make use of single-page JavaScript display applications, running on a Raspberry Pi web kiosk stack.
 
 The overall system has multiple components maintained over several repositories:
 
-* ta-apps - the Javascript display applications
-* ta-config-tool - a Javascript application that is used to maintain the configuration of what a given kiosk should display (e.g., which transit stops on which lines, along with other ancillary information)
+* ta-apps - the JavaScript display applications
+* ta-config-tool - a JavaScript application that is used to maintain the configuration of what a given kiosk should display (e.g., which transit stops on which lines, along with other ancillary information)
 * ta-firebase-services - web services for exposing the data in our firebase stores
 * ta-rpi-launcher - the scripts used in the web kiosk to query the configuration to display
 * [not yet in a repo] - utilities to ingest GTFS data about the transit systems we serve
 * [not yet in a repo] - back-end utilities for reporting uptime and downtime info for each installation, fleet dashboard
 
-New Relic is also used for operational monitoring (web service health, Javascript errors, etc.) of the display apps.
+New Relic is also used for operational monitoring (web service health, JavaScript errors, etc.) of the display apps.
 
 ```mermaid
 architecture-beta
