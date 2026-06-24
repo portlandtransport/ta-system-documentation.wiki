@@ -29,7 +29,7 @@ architecture-beta
     app1:R <--> L:db1
     app1:B <-- T:db2
     app2:R --> L:db2
-    db1:R --> L:app3
+    db1:B --> T:app3
     db2:R --> L:app3
 
 
