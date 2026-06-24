@@ -25,9 +25,9 @@ architecture-beta
     service disk2(disk)[Storage] in appliance
     service server(server)[Server] in appliance
 
-    db:L -- R:server
+    db2:L -- R:server
     disk1:T -- B:server
-    disk2:T -- B:db
+    disk2:T -- B:db1
 
 
 
