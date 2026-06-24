@@ -6,3 +6,4 @@ The mission of the project is to provide passively available, easy to consume, i
 
 * [[High Level Architecture|High Level Architecture]]
 * [[Workplan|Workplan]]
+* [[Raspberry Pi Kiosk]]
