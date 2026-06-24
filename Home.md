@@ -25,9 +25,9 @@ architecture-beta
 
     
 
-    app1:L <--> R:db1
-    app1:T <-- R:db2
-    app2:L --> R:db2
+    app1:R <--> L:db1
+    app1:B <-- T:db2
+    app2:R --> L:db2
 
 
 
