@@ -20,6 +20,7 @@ architecture-beta
     group appliance(cloud)[Transit Appliance]
     service app1(server)[Config Tool] in appliance
     service app2(server)[Ingest GTFS] in appliance
+    service app3(server)[Display Apps] in appliance
     service db1(database)[Configs Store] in appliance
     service db2(database)[Stops Store] in appliance
 
@@ -28,6 +29,9 @@ architecture-beta
     app1:R <--> L:db1
     app1:B <-- T:db2
     app2:R --> L:db2
+    db1:L --> R:app3
+    db2:L --> R:app3
+
 
 
 
