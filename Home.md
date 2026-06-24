@@ -5,5 +5,6 @@ The Transit Appliance Project is a non-profit, open source project of Portland T
 The mission of the project is to provide passively available, easy to consume, information about transit and other non-auto mobility options in the community in the Portland-Vancouver metro area. We do this by installing transit arrival screens in locations where people gather near transit: cafes, schools, office and apartment lobbies, etc.
 
 * [[High Level Architecture|High Level Architecture]]
-* [[Workplan|Workplan]]
+* [[Philosophy of Redundancy]]
 * [[Raspberry Pi Kiosk]]
+* [[Workplan|Workplan]]
