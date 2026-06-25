@@ -8,4 +8,5 @@ We currently operate three versions of the kiosk stack:
 * 7.x series - Raspberry Pi OS based on Debian Trixie - Running on Pi 4 and 5 (not performant on Pi 3)
 
 [[Recipe for Building 7.x on Trixie]]
+
 [[3D printed case]]
