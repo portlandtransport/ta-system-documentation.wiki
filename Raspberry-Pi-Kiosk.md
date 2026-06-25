@@ -3,8 +3,9 @@ Our Raspberry Pi Kiosk stack uses Raspberry Pi OS to boot and then load the Chro
 The JavaScript loader will then attempt to find the application code on multiple code servers. Upon successfully pinging a code server for the HTML/JavaScript single page app, it will load the app in the browser.
 
 We currently operate three versions of the kiosk stack:
-* 5.x series? - Raspberry Pi OS based on Debian Jessie - Running on Pi 3
-* 6.x series? - Raspberry Pi OS based on Debian Buster
+* 5.x series - Raspberry Pi OS based on Debian Bullseye - Running on Pi 3 and Pi 4
+* 6.x series - Raspberry Pi OS based on Debian Bookworm - Running on Pi 4 and 5 (not performant on Pi 3)
 * 7.x series - Raspberry Pi OS based on Debian Trixie - Running on Pi 4 and 5 (not performant on Pi 3)
 
-(more detail to come, also want to include the current recipe for the stack under Debian Trixie)
+[Recipe for Building 7.x on Trixie]
+[3D printed case]
