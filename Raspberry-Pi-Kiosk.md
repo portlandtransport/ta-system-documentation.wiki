@@ -2,6 +2,8 @@ Our Raspberry Pi Kiosk stack uses Raspberry Pi OS to boot and then load the Chro
 
 The JavaScript loader will then attempt to find the application code on multiple code servers. Upon successfully pinging a code server for the HTML/JavaScript single page app, it will load the app in the browser.
 
+The current kiosk code is found in the [ta-rpi-launcher](https://github.com/portlandtransport/ta-rpi-launcher) repo.
+
 We currently operate three versions of the kiosk stack:
 * 5.x series - Raspberry Pi OS based on Debian Bullseye - Running on Pi 3 and Pi 4
 * 6.x series - Raspberry Pi OS based on Debian Bookworm - Running on Pi 4 and 5 (not performant on Pi 3)
