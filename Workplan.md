@@ -1,5 +1,5 @@
 ## Current short-term Workplan
-* Develop 'overlay content' capability to show something useful during the period when we are loading our web app. This is a specific requirement of the Library pilot project.
+* ~~Develop 'overlay content' capability to show something useful during the period when we are loading our web app. This is a specific requirement of the Library pilot project.~~ [Delivered]
 * Add support for Canby Area Transit agency to support screen location near the Oregon City Transit Center.
 * Add support for C-Tran agency to expand our service area and provide info in portions of TriMet service area where C-Tran also provides service (e.g., Lloyd District)
 
